@@ -1,6 +1,6 @@
 # Anton Tkachuk — Python Backend Developer
 
-## [⬇ Download resume (PDF)](https://github.com/tkachuk2291/resume/raw/main/Anton_Tkachuk_CV.pdf) · [🚀 Portfolio: 10+ live products](https://server.tail637fbe.ts.net:8443/me/)
+## [⬇ Download resume (PDF)](https://drive.google.com/file/d/1jzHy2QPYyS3Rav5vRGxVNgBufqw9f3xk/view) · [🚀 Portfolio: 10+ live products](https://server.tail637fbe.ts.net:8443/me/)
 
 [![Anton Tkachuk — Python Backend Developer](cover.png)](https://github.com/tkachuk2291/resume/raw/main/Anton_Tkachuk_CV.pdf)
 
